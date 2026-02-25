@@ -172,3 +172,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Kaggle for the Vegetable Image Dataset
 - TensorFlow/Keras team for the deep learning framework
 - Flask team for the web framework
+- 
+
+## 📂 Dataset
+
+You can download the dataset from the link below:
+
+[Download Dataset](https://drive.google.com/file/d/1MEGaZbbISf5zILl5VMlbj7jJfPkOxqYe/view?usp=drive_link)
